@@ -1,0 +1,30 @@
+# Models and checkpoints
+checkpoints/
+*.pt
+
+# Training logs and results
+training_logs/
+results/
+*.npy
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+*.swp
+
+# Large data files (if any)
+*.npy
+*.npz
+
+# Symlinks (will be recreated locally)
+exp_geopt
+layers_geopt
+utils_geopt

@@ -1,0 +1,12 @@
+import numpy as np
+v2_train = np.load('/home/zzh/AdaGeoPT/training_logs/adageopt_crash_v2_train_loss.npy')
+v2_test = np.load('/home/zzh/AdaGeoPT/training_logs/adageopt_crash_v2_test_loss.npy')
+print('=== AdaGeoPT V2 Results (200 epochs) ===')
+print(f'Final train loss: {v2_train[-1]:.6f}')
+print(f'Final test loss: {v2_test[-1]:.6f}')
+print(f'Best test loss: {v2_test.min():.6f} at epoch {v2_test.argmin()}')
+print()
+print('Comparison:')
+print(f'  GeoPT_finetune (baseline): 0.179528')
+print(f'  AdaGeoPT v1:              0.185550')
+print(f'  AdaGeoPT v2 (this run):   {v2_test[-1]:.6f}')
